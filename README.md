@@ -1,4 +1,4 @@
-This project is built with:
+Este proyecto esta construido con:
 
 - Vite
 - TypeScript
